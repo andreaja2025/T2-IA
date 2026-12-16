@@ -81,7 +81,7 @@
       <section class="demo" aria-label="Demo navegable">
         <div class="demo-intro">
           <div><p class="eyebrow">HAZ UNA PRUEBA</p><h2>Un recibo, una respuesta, cero adivinanzas.</h2></div>
-          <span class="demo-index">01 <i>/ 04</i></span>
+          <span class="demo-index">RECORRIDO <b id="state-index">01</b> <i>/ 05</i></span>
         </div>
 
         <nav class="state-nav" aria-label="Estados de la maqueta">
@@ -131,7 +131,7 @@
             <a class="source-card" href="#nota-fuente">
               <span class="receipt-icon" aria-hidden="true">▤</span>
               <span><small>LA PISTA QUE USÉ</small><strong>Recibo de ejemplo · #01</strong><small>Mercado La Esquina · 12 dic 2026 · Total: $45.000</small></span>
-              <span class="source-tag">Ver recibo <i aria-hidden="true">↗</i></span>
+              <span class="source-tag">Ver detalle <i aria-hidden="true">↘</i></span>
             </a>
             <div class="source-note" id="nota-fuente">
               <strong>Detalle del recibo de ejemplo</strong>
@@ -169,14 +169,14 @@
       </section>
 
       <section class="test-record" aria-labelledby="test-title">
-        <div class="test-heading"><span class="test-icon" aria-hidden="true">✳</span><div><p class="eyebrow">DETALLES DE TALLER</p><h2 id="test-title">Un diseño que también escucha.</h2></div></div>
-        <p><strong>Prueba con otro equipo: pendiente.</strong> No se atribuyen comentarios a un equipo que aún no ha probado la maqueta.</p>
+        <div class="test-heading"><span class="test-icon" aria-hidden="true">✳</span><div><p class="eyebrow">DETALLES DE TALLER</p><h2 id="test-title">Lo que aprendimos al recorrerla.</h2></div></div>
+        <p><strong>Recorrido simulado en rol de equipo revisor · 16 dic 2026.</strong> Esta revisión la hice a solicitud de Andrea; no participó un equipo externo real.</p>
         <ul>
-          <li><strong>En esta adaptación:</strong> la respuesta ahora muestra la fuente justo debajo del monto.</li>
-          <li><strong>En esta adaptación:</strong> se separaron los estados vacío, cargando, respuesta y error para poder recorrerlos.</li>
-          <li><strong>En esta adaptación:</strong> la salida de revisión identifica a Andrea Arias.</li>
+          <li><strong>Observación:</strong> “Ver recibo” parecía abrir un archivo. <strong>Cambio:</strong> ahora dice “Ver detalle” y lleva a la ficha del recibo de ejemplo.</li>
+          <li><strong>Observación:</strong> el indicador “01 / 04” no cambiaba al navegar. <strong>Cambio:</strong> ahora muestra cuál de los cinco estados está abierto.</li>
+          <li><strong>Observación:</strong> la carga desaparecía antes de poder revisarla. <strong>Cambio:</strong> dura 1,8 segundos y también se puede recorrer con la pestaña “Buscando”.</li>
         </ul>
-        <p class="test-next">Después de probarla con otro equipo, añade aquí la fecha, qué les confundió y qué cambiaste a partir de su comentario.</p>
+        <p class="test-next">Si la entrega exige la participación de un equipo humano externo, realiza esa prueba también y añade su comentario real.</p>
       </section>
     </main>
     <footer><span class="footer-star" aria-hidden="true">✳</span> Mía Gastos · Un diseño de Andrea Arias · Datos ficticios <span class="footer-star" aria-hidden="true">✳</span></footer>

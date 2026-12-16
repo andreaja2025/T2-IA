@@ -33,17 +33,21 @@ con CSS y respetan la preferencia del navegador por reducir el movimiento.
 - Es una maqueta de una sola sesión: no solicita ni almacena información de
   varios usuarios.
 
-## Prueba con otro equipo
+## Recorrido de prueba
 
-La prueba con otro equipo todavía está pendiente. No se inventaron participantes
-ni observaciones. Antes de entregar, recorre la maqueta con otro equipo y
-completa en `index.html` el registro de prueba: equipo/fecha, qué resultó
-confuso y qué cambio hiciste a partir de ese comentario.
+El 16 de diciembre de 2026 hice un recorrido simulado en rol de equipo revisor,
+a solicitud de Andrea. No participó un equipo externo real:
 
-En esta adaptación ya se separaron los estados, se añadió una fuente explícita
-a la respuesta de ejemplo, se hizo visible el error honesto y se dejó clara la
-salida hacia Andrea. Estos son cambios de la adaptación, no resultados
-atribuidos a una prueba que aún no se ha realizado.
+- “Ver recibo” podía hacer pensar que se abría un archivo. Lo cambié por
+  “Ver detalle” y el enlace lleva a la ficha ficticia que respalda la respuesta.
+- El indicador “01 / 04” no cambiaba al recorrer los estados. Ahora el número
+  se actualiza para los cinco estados.
+- La espera del estado de carga era breve. Ahora dura 1,8 segundos y también
+  puede abrirse desde la navegación.
+
+Si la entrega exige una prueba con un equipo humano externo, realiza ese
+recorrido y agrega su observación real en `index.html`; esta simulación no la
+reemplaza.
 
 ## Entrega
 
