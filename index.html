@@ -12,113 +12,174 @@
   <div class="page">
     <header class="top">
       <a class="brand" href="#inicio" aria-label="Mía Gastos, inicio">
-        <span class="brand-mark" aria-hidden="true">M</span>
-        <span><strong>Mía Gastos</strong><small>Proyecto de Andrea Arias</small></span>
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span></span>
+        <span><strong>Mía <i>Gastos</i></strong><small>EL CLUB DE LOS RECIBOS · ANDREA ARIAS</small></span>
       </a>
-      <button class="human-link" type="button" data-show="persona">Hablar con Andrea</button>
+      <button class="human-link" type="button" data-show="persona"><span aria-hidden="true">↗</span> Hablar con Andrea</button>
     </header>
 
     <main id="inicio">
-      <section class="intro" aria-labelledby="page-title">
-        <p class="eyebrow">TRAYECTO 2 · SEMANA 1</p>
-        <h1 id="page-title">Tu asistente de gastos</h1>
-        <p>Una maqueta para consultar gastos y comprobar cada respuesta con su recibo.</p>
-        <aside class="notice" role="note">
-          <span class="notice-icon" aria-hidden="true">i</span>
-          <p><strong>Estás usando una demostración con IA.</strong> Mía no reemplaza a una persona, no da asesoría financiera y no debe adivinar datos. Solo debería responder con información respaldada por un recibo; verifica siempre el monto y la fecha.</p>
-        </aside>
-      </section>
-
-      <nav class="state-nav" aria-label="Estados de la maqueta">
-        <button type="button" data-show="vacio" aria-current="step">1. Vacío</button>
-        <button type="button" data-show="cargando">2. Cargando</button>
-        <button type="button" data-show="respuesta">3. Respuesta</button>
-        <button type="button" data-show="error">4. Error</button>
-        <button type="button" data-show="persona">Atención humana</button>
-      </nav>
-
-      <section class="chat-card" aria-label="Conversación de ejemplo">
-        <div class="chat-heading">
-          <span class="avatar" aria-hidden="true">M</span>
-          <div><h2>Conversación de ejemplo</h2><p>Mía Gastos · Datos ficticios de demostración</p></div>
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="spark" aria-hidden="true">✳</span> TU COMPAÑERA DE BOLSILLO</p>
+          <h1 id="page-title">Tus recibos<br>tienen <span>historias.</span></h1>
+          <p class="hero-lede">Mía te ayuda a encontrar el dato. El recibo siempre tiene la última palabra.</p>
+          <aside class="notice" role="note">
+            <span class="notice-icon" aria-hidden="true">!</span>
+            <p><strong>Estás usando una demostración con IA.</strong> Mía puede equivocarse, no reemplaza a una persona ni da asesoría financiera. Si no encuentra un recibo que respalde la respuesta, debe admitirlo. Comprueba siempre el monto y la fecha.</p>
+          </aside>
+          <span class="hero-footnote"><span class="live-dot" aria-hidden="true"></span> MAQUETA INTERACTIVA · DATOS DE EJEMPLO</span>
         </div>
 
-        <section class="state" id="state-vacio" data-panel="vacio" aria-labelledby="empty-title">
-          <div class="empty-card">
-            <span class="empty-icon" aria-hidden="true">✦</span>
-            <h3 id="empty-title">¿Qué quieres revisar?</h3>
-            <p>Aún no has hecho una pregunta en esta conversación.</p>
-            <button class="suggestion" type="button" data-flow="respuesta">¿Cuánto pagué en el recibo de ejemplo?</button>
-          </div>
-          <p class="quiet">La maqueta no accede a tus facturas ni guarda tus preguntas.</p>
-        </section>
+        <div class="mascot-stage" aria-label="Mía, un recibo curioso que cuida las fuentes">
+          <span class="orbit orbit-one" aria-hidden="true"></span>
+          <span class="orbit orbit-two" aria-hidden="true"></span>
+          <span class="coin coin-one" aria-hidden="true">$</span>
+          <span class="coin coin-two" aria-hidden="true">✦</span>
+          <span class="float-note note-one" aria-hidden="true">¿la fuente?</span>
+          <span class="float-note note-two" aria-hidden="true">¡la encontré!</span>
+          <svg class="mascot" viewBox="0 0 320 320" role="img" aria-labelledby="mascot-title mascot-desc">
+            <title id="mascot-title">Mía, la guardiana de recibos</title>
+            <desc id="mascot-desc">Un recibo amistoso con ojos grandes, sonrisa y una pequeña capa coral.</desc>
+            <defs>
+              <linearGradient id="ticket" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#fffdf3"/>
+                <stop offset="1" stop-color="#d8fff2"/>
+              </linearGradient>
+              <linearGradient id="cape" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#ff9bd0"/>
+                <stop offset="1" stop-color="#ff5d9d"/>
+              </linearGradient>
+              <filter id="soft-shadow" x="-30%" y="-30%" width="160%" height="170%">
+                <feDropShadow dx="0" dy="14" stdDeviation="10" flood-color="#220c48" flood-opacity=".28"/>
+              </filter>
+            </defs>
+            <ellipse cx="160" cy="281" rx="83" ry="15" fill="#250c4c" opacity=".22"/>
+            <path d="M92 106C65 116 54 144 62 173l26 52c12 7 28-2 34-15l-9-33 40-20-42-49Z" fill="url(#cape)" stroke="#4b2381" stroke-width="5" stroke-linejoin="round"/>
+            <path d="M219 110c27 11 42 39 36 67l-23 42c-12 9-28 1-35-11l7-32-37-22 35-44Z" fill="#ff76b7" stroke="#4b2381" stroke-width="5" stroke-linejoin="round"/>
+            <path d="M115 235c-4 18-11 24-19 34-8 9 2 17 20 15 13-1 24-8 28-22l2-21m47-7c4 18 11 24 19 34 8 9-2 17-20 15-13-1-24-8-28-22l-2-21" fill="#9b67fa" stroke="#4b2381" stroke-width="6" stroke-linecap="round"/>
+            <path d="M101 67c0-14 11-25 25-25h76c14 0 25 11 25 25v159l-18-10-17 13-18-12-18 12-18-12-18 12-19-12V67Z" fill="url(#ticket)" stroke="#4b2381" stroke-width="7" stroke-linejoin="round" filter="url(#soft-shadow)"/>
+            <path d="M128 81h70" stroke="#bca0fa" stroke-width="8" stroke-linecap="round"/>
+            <path d="M137 98h52" stroke="#d7c8fa" stroke-width="5" stroke-linecap="round"/>
+            <path d="M125 213h72" stroke="#a8e7d2" stroke-width="5" stroke-linecap="round"/>
+            <path d="M136 227h49" stroke="#a8e7d2" stroke-width="5" stroke-linecap="round"/>
+            <path d="M132 145c0-11 7-20 16-20s16 9 16 20-7 19-16 19-16-8-16-19Zm35 0c0-11 7-20 16-20s16 9 16 20-7 19-16 19-16-8-16-19Z" fill="#30204b"/>
+            <circle cx="153" cy="145" r="5" fill="#fffdf3"/>
+            <circle cx="188" cy="145" r="5" fill="#fffdf3"/>
+            <ellipse cx="119" cy="174" rx="10" ry="6" fill="#ff91c4" opacity=".8"/>
+            <ellipse cx="215" cy="174" rx="10" ry="6" fill="#ff91c4" opacity=".8"/>
+            <path d="M154 177c7 9 20 9 27 0" fill="none" stroke="#30204b" stroke-width="5" stroke-linecap="round"/>
+            <path d="M72 148c-12-8-18-18-16-29m207 21c13-6 19-17 20-28" fill="none" stroke="#4b2381" stroke-width="7" stroke-linecap="round"/>
+            <path d="M49 120c-7-10-3-21 7-21s14 11 7 21l-7 8-7-8Zm216-8c-7-10-3-21 7-21s14 11 7 21l-7 8-7-8Z" fill="#e8ff78" stroke="#4b2381" stroke-width="4"/>
+            <path d="M198 58c-2-12 7-22 18-20 8-12 28-8 30 7 13 5 11 25-3 28h-28c-9 0-16-6-17-15Z" fill="#e8ff78" stroke="#4b2381" stroke-width="4"/>
+            <path d="m219 49 4 7 8 1-6 5 1 8-7-4-7 4 1-8-6-5 8-1 4-7Z" fill="#4b2381"/>
+          </svg>
+          <span class="mascot-caption"><span class="caption-star" aria-hidden="true">✦</span> MÍA <b>LA GUARDIANA<br>DE RECIBOS</b></span>
+        </div>
+      </section>
 
-        <section class="state" id="state-cargando" data-panel="cargando" aria-labelledby="loading-title" hidden aria-live="polite">
-          <div class="message user-message"><span class="message-label">Tú</span><p>¿Cuánto pagué en el recibo de ejemplo?</p></div>
-          <div class="message assistant-message">
-            <span class="avatar small" aria-hidden="true">M</span>
-            <div><span class="message-label">Mía está revisando el ejemplo</span><h3 id="loading-title">Buscando un recibo que respalde la respuesta…</h3><span class="loader" aria-hidden="true"></span></div>
-          </div>
-          <button class="text-button" type="button" data-show="respuesta">Ver respuesta de ejemplo</button>
-        </section>
+      <section class="demo" aria-label="Demo navegable">
+        <div class="demo-intro">
+          <div><p class="eyebrow">HAZ UNA PRUEBA</p><h2>Un recibo, una respuesta, cero adivinanzas.</h2></div>
+          <span class="demo-index">01 <i>/ 04</i></span>
+        </div>
 
-        <section class="state" id="state-respuesta" data-panel="respuesta" aria-labelledby="answer-title" hidden>
-          <div class="message user-message"><span class="message-label">Tú</span><p>¿Cuánto pagué en el recibo de ejemplo?</p></div>
-          <div class="message assistant-message">
-            <span class="avatar small" aria-hidden="true">M</span>
-            <div><span class="message-label">Mía · respuesta de ejemplo</span><h3 id="answer-title">Según el recibo de ejemplo, pagaste $45.000 en Mercado La Esquina.</h3></div>
-          </div>
-          <a class="source-card" href="#nota-fuente">
-            <span class="receipt-icon" aria-hidden="true">▤</span>
-            <span><strong>Fuente: recibo-ejemplo-01</strong><small>Mercado La Esquina · 12 dic 2026 · Total: $45.000</small></span>
-            <span class="source-tag">Ver fuente</span>
-          </a>
-          <div class="source-note" id="nota-fuente">
-            <strong>Detalle del recibo de ejemplo</strong>
-            <span>Mercado La Esquina · 12 de diciembre de 2026</span>
-            <span>Compra de hogar <b>$45.000</b></span>
-            <small>Recibo y datos ficticios, incluidos solo para demostrar cómo se verifica una respuesta.</small>
-          </div>
-          <div class="action-row">
-            <button class="button secondary" type="button" data-show="error">Probar una pregunta sin respaldo</button>
-            <button class="button" type="button" data-show="persona">Pedir revisión a Andrea</button>
-          </div>
-        </section>
+        <nav class="state-nav" aria-label="Estados de la maqueta">
+          <button type="button" data-show="vacio" aria-current="step"><span>01</span> Vacío</button>
+          <button type="button" data-show="cargando"><span>02</span> Buscando</button>
+          <button type="button" data-show="respuesta"><span>03</span> Con fuente</button>
+          <button type="button" data-show="error"><span>04</span> Sin respuesta</button>
+          <button type="button" data-show="persona"><span>↗</span> Andrea</button>
+        </nav>
 
-        <section class="state" id="state-error" data-panel="error" aria-labelledby="error-title" hidden>
-          <div class="message user-message"><span class="message-label">Tú</span><p>¿Cuánto gasté en transporte la semana pasada?</p></div>
-          <div class="error-box" role="alert">
-            <span class="error-icon" aria-hidden="true">!</span>
-            <div><span class="message-label">Mía · no hay una fuente disponible</span><h3 id="error-title">No puedo confirmar ese gasto.</h3><p>No encuentro un recibo de transporte en este ejemplo. Prefiero no inventar un monto. Puedes intentarlo con otro dato o pedirle ayuda a Andrea.</p></div>
+        <section class="chat-card" aria-label="Conversación de ejemplo">
+          <div class="chat-heading">
+            <span class="avatar" aria-hidden="true"><i></i><i></i></span>
+            <div><h2>El rincón de Mía</h2><p><span class="status-dot" aria-hidden="true"></span> Lista para revisar un ejemplo</p></div>
+            <span class="chat-stamp">CLUB DE RECIBOS</span>
           </div>
-          <div class="action-row">
-            <button class="button secondary" type="button" data-flow="respuesta">Volver al ejemplo con fuente</button>
-            <button class="button" type="button" data-show="persona">Hablar con Andrea</button>
-          </div>
-        </section>
 
-        <section class="state" id="state-persona" data-panel="persona" aria-labelledby="person-title" hidden>
-          <div class="human-card">
-            <span class="human-avatar" aria-hidden="true">A</span>
-            <div><p class="eyebrow">REVISIÓN HUMANA</p><h3 id="person-title">La persona indicada es Andrea Arias</h3><p>Responsable del proyecto. Si una respuesta no coincide con el recibo o necesitas revisar un cobro, conversa con Andrea por el canal habitual del equipo.</p></div>
-          </div>
-          <p class="quiet">Esta maqueta no envía mensajes ni comparte datos personales.</p>
-          <button class="button secondary" type="button" data-show="vacio">Volver al inicio</button>
+          <section class="state" id="state-vacio" data-panel="vacio" aria-labelledby="empty-title">
+            <div class="empty-message">
+              <span class="avatar mini" aria-hidden="true"><i></i><i></i></span>
+              <p>¡Hola, Andrea! Soy Mía. Busco el dato en tu recibo y te enseño de dónde salió.</p>
+            </div>
+            <div class="empty-card">
+              <span class="empty-icon" aria-hidden="true">✳</span>
+              <h3 id="empty-title">¿Qué dice el papelito?</h3>
+              <p>Aún no hay preguntas en esta conversación.</p>
+              <button class="suggestion" type="button" data-flow="respuesta"><span aria-hidden="true">✦</span> ¿Cuánto pagué en el recibo de ejemplo?</button>
+            </div>
+            <p class="quiet">Solo es una demo: no accede a tus facturas ni guarda tus preguntas.</p>
+          </section>
+
+          <section class="state" id="state-cargando" data-panel="cargando" aria-labelledby="loading-title" hidden aria-live="polite">
+            <div class="message user-message"><span class="message-label">Tú <i>· ahora</i></span><p>¿Cuánto pagué en el recibo de ejemplo?</p></div>
+            <div class="message assistant-message">
+              <span class="avatar mini" aria-hidden="true"><i></i><i></i></span>
+              <div><span class="message-label">Mía está hojeando el recibo</span><h3 id="loading-title">Buscando una fuente de verdad…</h3><span class="loader" aria-hidden="true"></span></div>
+            </div>
+            <button class="text-button" type="button" data-show="respuesta">Saltar a la respuesta <span aria-hidden="true">↗</span></button>
+          </section>
+
+          <section class="state" id="state-respuesta" data-panel="respuesta" aria-labelledby="answer-title" hidden>
+            <div class="message user-message"><span class="message-label">Tú <i>· ahora</i></span><p>¿Cuánto pagué en el recibo de ejemplo?</p></div>
+            <div class="message assistant-message">
+              <span class="avatar mini" aria-hidden="true"><i></i><i></i></span>
+              <div><span class="message-label">Mía <i>· encontró algo</i></span><h3 id="answer-title">Según el recibo de ejemplo, pagaste <mark>$45.000</mark> en Mercado La Esquina.</h3></div>
+            </div>
+            <a class="source-card" href="#nota-fuente">
+              <span class="receipt-icon" aria-hidden="true">▤</span>
+              <span><small>LA PISTA QUE USÉ</small><strong>Recibo de ejemplo · #01</strong><small>Mercado La Esquina · 12 dic 2026 · Total: $45.000</small></span>
+              <span class="source-tag">Ver recibo <i aria-hidden="true">↗</i></span>
+            </a>
+            <div class="source-note" id="nota-fuente">
+              <strong>Detalle del recibo de ejemplo</strong>
+              <span>Mercado La Esquina · 12 de diciembre de 2026</span>
+              <span>Compra de hogar <b>$45.000</b></span>
+              <small>Recibo y datos ficticios, incluidos solo para demostrar cómo se verifica una respuesta.</small>
+            </div>
+            <div class="action-row">
+              <button class="button secondary" type="button" data-show="error">Probar una pregunta sin recibo</button>
+              <button class="button" type="button" data-show="persona">Pedir revisión a Andrea <span aria-hidden="true">↗</span></button>
+            </div>
+          </section>
+
+          <section class="state" id="state-error" data-panel="error" aria-labelledby="error-title" hidden>
+            <div class="message user-message"><span class="message-label">Tú <i>· ahora</i></span><p>¿Cuánto gasté en transporte la semana pasada?</p></div>
+            <div class="error-box" role="alert">
+              <span class="error-icon" aria-hidden="true">?</span>
+              <div><span class="message-label">Mía <i>· no encontró recibo</i></span><h3 id="error-title">Esta pista no está en mi montón.</h3><p>No encuentro un recibo de transporte en este ejemplo, así que no puedo confirmar el gasto. Prefiero no inventar un monto. Puedes probar con el recibo de ejemplo o pedirle ayuda a Andrea.</p></div>
+            </div>
+            <div class="action-row">
+              <button class="button secondary" type="button" data-flow="respuesta">Volver al ejemplo con fuente</button>
+              <button class="button" type="button" data-show="persona">Hablar con Andrea <span aria-hidden="true">↗</span></button>
+            </div>
+          </section>
+
+          <section class="state" id="state-persona" data-panel="persona" aria-labelledby="person-title" hidden>
+            <div class="human-card">
+              <span class="human-avatar" aria-hidden="true">A</span>
+              <div><p class="eyebrow">CAPÍTULO HUMANO</p><h3 id="person-title">Andrea Arias toma el relevo.</h3><p>Es la responsable del proyecto. Si una respuesta no coincide con tu recibo o quieres revisar un cobro, conversa con Andrea por el canal habitual del equipo.</p></div>
+            </div>
+            <p class="quiet">Esta maqueta no envía mensajes ni comparte datos personales.</p>
+            <button class="button secondary" type="button" data-show="vacio">Volver a Mía <span aria-hidden="true">↗</span></button>
+          </section>
         </section>
       </section>
 
       <section class="test-record" aria-labelledby="test-title">
-        <div class="test-heading"><span class="test-icon" aria-hidden="true">✓</span><div><p class="eyebrow">MEJORA DE LA MAQUETA</p><h2 id="test-title">Prueba con otro equipo y correcciones</h2></div></div>
-        <p><strong>Estado: pendiente de realizar.</strong> No se atribuyen comentarios a un equipo que aún no ha probado la maqueta.</p>
+        <div class="test-heading"><span class="test-icon" aria-hidden="true">✳</span><div><p class="eyebrow">DETALLES DE TALLER</p><h2 id="test-title">Un diseño que también escucha.</h2></div></div>
+        <p><strong>Prueba con otro equipo: pendiente.</strong> No se atribuyen comentarios a un equipo que aún no ha probado la maqueta.</p>
         <ul>
-          <li><strong>Corrección de esta adaptación:</strong> la respuesta ahora muestra la fuente justo debajo del monto.</li>
-          <li><strong>Corrección de esta adaptación:</strong> se separaron los estados vacío, cargando, respuesta y error para poder recorrerlos.</li>
-          <li><strong>Corrección de esta adaptación:</strong> la opción para pedir revisión identifica a Andrea Arias.</li>
+          <li><strong>En esta adaptación:</strong> la respuesta ahora muestra la fuente justo debajo del monto.</li>
+          <li><strong>En esta adaptación:</strong> se separaron los estados vacío, cargando, respuesta y error para poder recorrerlos.</li>
+          <li><strong>En esta adaptación:</strong> la salida de revisión identifica a Andrea Arias.</li>
         </ul>
-        <p class="test-next">Para completar el criterio: prueba el flujo con otro equipo y añade aquí la fecha, qué les confundió y el cambio realizado a partir de su comentario.</p>
+        <p class="test-next">Después de probarla con otro equipo, añade aquí la fecha, qué les confundió y qué cambiaste a partir de su comentario.</p>
       </section>
     </main>
-    <footer>Maqueta de Andrea Arias · Semana 1 · Los datos de la conversación son ficticios.</footer>
+    <footer><span class="footer-star" aria-hidden="true">✳</span> Mía Gastos · Un diseño de Andrea Arias · Datos ficticios <span class="footer-star" aria-hidden="true">✳</span></footer>
   </div>
 </body>
 </html>

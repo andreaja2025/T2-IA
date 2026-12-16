@@ -19,6 +19,11 @@ La conversación y el recibo son datos ficticios para la maqueta. La interfaz
 avisa que utiliza IA, explica sus límites y señala que sus respuestas deben
 verificarse contra la fuente.
 
+La identidad visual usa una paleta ciruela, coral y cian, con Mía como un
+personaje original inspirado en un recibo animado. La ilustración es vectorial
+y está integrada en el HTML; los detalles flotantes y la animación se crean
+con CSS y respetan la preferencia del navegador por reducir el movimiento.
+
 ## Decisiones de diseño
 
 - La respuesta se limita a datos que pueda respaldar con un recibo; si no hay
