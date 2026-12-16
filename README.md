@@ -23,6 +23,9 @@ La identidad visual usa una paleta ciruela, coral y cian, con Mía como un
 personaje original inspirado en un recibo animado. La ilustración es vectorial
 y está integrada en el HTML; los detalles flotantes y la animación se crean
 con CSS y respetan la preferencia del navegador por reducir el movimiento.
+Al pasar el cursor o enfocar el personaje, Mía saluda. Al desplazarte, una
+versión compacta la acompaña por las secciones y actualiza su mensaje según la
+zona visible.
 
 ## Decisiones de diseño
 

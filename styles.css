@@ -134,6 +134,7 @@ h1 span { color: var(--lime); font-family: Georgia, serif; font-weight: 500; fon
 .live-dot { box-shadow: 0 0 11px var(--cyan); }
 
 .mascot-stage { position: relative; z-index: 1; display: grid; min-height: 410px; place-items: center; isolation: isolate; }
+.mascot-stage:focus-visible { outline: 3px solid var(--lime); outline-offset: -10px; }
 .mascot-stage::before {
   position: absolute;
   z-index: -1;
@@ -149,6 +150,33 @@ h1 span { color: var(--lime); font-family: Georgia, serif; font-weight: 500; fon
 .orbit-two { width: 355px; height: 155px; border-color: #9ff5e65c; transform: rotate(38deg); }
 .mascot { position: relative; z-index: 1; width: min(83%, 330px); overflow: visible; animation: bob 4s ease-in-out infinite; }
 @keyframes bob { 0%, 100% { transform: translateY(0) rotate(-1deg); } 50% { transform: translateY(-10px) rotate(1deg); } }
+.mascot-greeting {
+  position: absolute;
+  z-index: 4;
+  top: 12%;
+  right: 2%;
+  max-width: 190px;
+  border: 2px solid var(--plum);
+  border-radius: 14px 14px 4px 14px;
+  padding: 8px 11px;
+  background: var(--lime);
+  color: var(--plum);
+  font-size: .75rem;
+  font-weight: 900;
+  box-shadow: 3px 4px 0 var(--plum);
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(7px, 8px) scale(.92) rotate(3deg);
+  transition: opacity .18s ease, transform .18s ease, visibility .18s;
+  visibility: hidden;
+}
+.mascot-greeting i { margin-left: 3px; color: #da4b9b; font-size: 1rem; font-style: normal; }
+.mascot-stage:hover .mascot-greeting, .mascot-stage:focus-visible .mascot-greeting { opacity: 1; transform: translate(0) scale(1) rotate(2deg); visibility: visible; }
+.mascot-stage:hover .mascot, .mascot-stage:focus-visible .mascot { animation: greet-bounce .62s ease-in-out; }
+@keyframes greet-bounce { 0%, 100% { transform: translateY(0) rotate(0); } 30% { transform: translateY(-15px) rotate(-4deg); } 60% { transform: translateY(-4px) rotate(3deg); } }
+.wave-arm { transform-box: view-box; transform-origin: 263px 140px; }
+.mascot-stage:hover .wave-arm, .mascot-stage:focus-visible .wave-arm { animation: wave .55s ease-in-out 2; }
+@keyframes wave { 0%, 100% { transform: rotate(0); } 35% { transform: rotate(-24deg); } 70% { transform: rotate(14deg); } }
 .coin {
   position: absolute;
   z-index: 2;
@@ -280,6 +308,57 @@ h1 span { color: var(--lime); font-family: Georgia, serif; font-weight: 500; fon
 footer { padding: 21px 0 27px; color: #83778d; font-size: .75rem; text-align: center; }
 .footer-star { padding: 0 5px; color: #b15bd1; }
 
+.scroll-companion[hidden] { display: none; }
+.scroll-companion {
+  position: fixed;
+  z-index: 20;
+  right: max(12px, calc((100vw - 1260px) / 2));
+  bottom: 17px;
+  display: grid;
+  justify-items: end;
+  gap: 7px;
+  pointer-events: none;
+}
+.companion-message {
+  max-width: 194px;
+  border: 1.5px solid var(--plum);
+  border-radius: 13px 13px 3px 13px;
+  padding: 8px 10px;
+  background: var(--paper);
+  color: var(--plum);
+  font-size: .73rem;
+  font-weight: 800;
+  line-height: 1.35;
+  box-shadow: 3px 4px 0 #28134332;
+  opacity: 0;
+  transform: translateY(6px) scale(.96);
+  visibility: hidden;
+}
+.scroll-companion.is-speaking .companion-message { animation: say-hi 2.25s ease both; }
+@keyframes say-hi { 0%, 82%, 100% { opacity: 0; transform: translateY(6px) scale(.96); visibility: hidden; } 10%, 70% { opacity: 1; transform: translateY(0) scale(1); visibility: visible; } }
+.companion-figure { position: relative; display: block; width: 68px; height: 77px; animation: buddy-bob 3s ease-in-out infinite; }
+@keyframes buddy-bob { 0%, 100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-5px) rotate(2deg); } }
+.companion-ticket {
+  position: absolute;
+  right: 7px;
+  bottom: 2px;
+  width: 53px;
+  height: 65px;
+  border: 2px solid var(--plum);
+  border-radius: 15px 15px 13px 4px;
+  background: linear-gradient(145deg, #fffdf3 10%, var(--cyan));
+  box-shadow: 3px 4px 0 var(--plum), inset 0 4px 0 #ffffffa6;
+}
+.companion-eye { position: absolute; top: 21px; width: 6px; height: 8px; border-radius: 50%; background: var(--plum); }
+.companion-eye:nth-child(1) { left: 13px; }
+.companion-eye:nth-child(2) { right: 13px; }
+.companion-smile { position: absolute; top: 33px; left: 19px; width: 13px; height: 7px; border-bottom: 2px solid var(--plum); border-radius: 50%; }
+.companion-lines { position: absolute; right: 11px; bottom: 9px; left: 11px; height: 3px; border-radius: 3px; background: #9a72d1; box-shadow: 0 -6px 0 #cbb8e8; }
+.companion-arm { position: absolute; top: 34px; width: 12px; height: 8px; border: 2px solid var(--plum); border-radius: 7px; background: var(--pink); }
+.companion-arm.arm-left { left: 0; transform: rotate(25deg); }
+.companion-arm.arm-right { right: 0; transform: rotate(-25deg); }
+.companion-spark { position: absolute; top: 2px; right: 2px; color: #e85aab; font-size: 1.15rem; }
+
 :focus-visible { outline: 3px solid #e2b83c; outline-offset: 3px; }
 @media (max-width: 760px) {
   .page { width: min(100% - 28px, 620px); }
@@ -290,6 +369,7 @@ footer { padding: 21px 0 27px; color: #83778d; font-size: .75rem; text-align: ce
   .mascot-stage { min-height: 325px; }
   .mascot-stage::before { width: 245px; height: 245px; }
   .mascot { width: min(75%, 275px); }
+  .mascot-greeting { top: 7%; right: 4%; }
   .orbit { width: 300px; height: 118px; }
   .orbit-two { width: 315px; height: 135px; }
   .coin-one { top: 39px; right: 17%; }
@@ -313,6 +393,7 @@ footer { padding: 21px 0 27px; color: #83778d; font-size: .75rem; text-align: ce
   .mascot-stage { min-height: 285px; }
   .mascot-stage::before { width: 215px; height: 215px; }
   .mascot { width: min(76%, 245px); }
+  .mascot-greeting { top: 4%; right: 0; max-width: 155px; padding: 6px 8px; font-size: .68rem; }
   .orbit { width: 255px; height: 100px; }
   .orbit-two { width: 270px; height: 115px; }
   .coin { width: 36px; height: 36px; }
@@ -335,7 +416,8 @@ footer { padding: 21px 0 27px; color: #83778d; font-size: .75rem; text-align: ce
   .source-tag { font-size: .66rem; }
   .action-row { flex-direction: column; align-items: stretch; }
   .human-card { padding: 13px; }
+  .scroll-companion { right: 8px; bottom: 10px; transform: scale(.82); transform-origin: bottom right; }
 }
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }

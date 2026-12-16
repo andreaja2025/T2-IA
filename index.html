@@ -19,7 +19,7 @@
     </header>
 
     <main id="inicio">
-      <section class="hero" aria-labelledby="page-title">
+      <section class="hero" aria-labelledby="page-title" data-companion-message="¡Hola! Soy Mía, tu guardiana de recibos.">
         <div class="hero-copy">
           <p class="eyebrow"><span class="spark" aria-hidden="true">✳</span> TU COMPAÑERA DE BOLSILLO</p>
           <h1 id="page-title">Tus recibos<br>tienen <span>historias.</span></h1>
@@ -31,13 +31,14 @@
           <span class="hero-footnote"><span class="live-dot" aria-hidden="true"></span> MAQUETA INTERACTIVA · DATOS DE EJEMPLO</span>
         </div>
 
-        <div class="mascot-stage" aria-label="Mía, un recibo curioso que cuida las fuentes">
+        <div class="mascot-stage" tabindex="0" aria-label="Mía, un recibo curioso que cuida las fuentes. Pasa el cursor para saludar.">
           <span class="orbit orbit-one" aria-hidden="true"></span>
           <span class="orbit orbit-two" aria-hidden="true"></span>
           <span class="coin coin-one" aria-hidden="true">$</span>
           <span class="coin coin-two" aria-hidden="true">✦</span>
           <span class="float-note note-one" aria-hidden="true">¿la fuente?</span>
           <span class="float-note note-two" aria-hidden="true">¡la encontré!</span>
+          <span class="mascot-greeting" aria-hidden="true">¡Hola! Soy Mía. ¿Buscamos la fuente? <i>✦</i></span>
           <svg class="mascot" viewBox="0 0 320 320" role="img" aria-labelledby="mascot-title mascot-desc">
             <title id="mascot-title">Mía, la guardiana de recibos</title>
             <desc id="mascot-desc">Un recibo amistoso con ojos grandes, sonrisa y una pequeña capa coral.</desc>
@@ -69,8 +70,12 @@
             <ellipse cx="119" cy="174" rx="10" ry="6" fill="#ff91c4" opacity=".8"/>
             <ellipse cx="215" cy="174" rx="10" ry="6" fill="#ff91c4" opacity=".8"/>
             <path d="M154 177c7 9 20 9 27 0" fill="none" stroke="#30204b" stroke-width="5" stroke-linecap="round"/>
-            <path d="M72 148c-12-8-18-18-16-29m207 21c13-6 19-17 20-28" fill="none" stroke="#4b2381" stroke-width="7" stroke-linecap="round"/>
-            <path d="M49 120c-7-10-3-21 7-21s14 11 7 21l-7 8-7-8Zm216-8c-7-10-3-21 7-21s14 11 7 21l-7 8-7-8Z" fill="#e8ff78" stroke="#4b2381" stroke-width="4"/>
+            <path d="M72 148c-12-8-18-18-16-29" fill="none" stroke="#4b2381" stroke-width="7" stroke-linecap="round"/>
+            <g class="wave-arm">
+              <path d="M263 140c13-6 19-17 20-28" fill="none" stroke="#4b2381" stroke-width="7" stroke-linecap="round"/>
+              <path d="M265 112c-7-10-3-21 7-21s14 11 7 21l-7 8-7-8Z" fill="#e8ff78" stroke="#4b2381" stroke-width="4"/>
+            </g>
+            <path d="M49 120c-7-10-3-21 7-21s14 11 7 21l-7 8-7-8Z" fill="#e8ff78" stroke="#4b2381" stroke-width="4"/>
             <path d="M198 58c-2-12 7-22 18-20 8-12 28-8 30 7 13 5 11 25-3 28h-28c-9 0-16-6-17-15Z" fill="#e8ff78" stroke="#4b2381" stroke-width="4"/>
             <path d="m219 49 4 7 8 1-6 5 1 8-7-4-7 4 1-8-6-5 8-1 4-7Z" fill="#4b2381"/>
           </svg>
@@ -92,7 +97,7 @@
           <button type="button" data-show="persona"><span>↗</span> Andrea</button>
         </nav>
 
-        <section class="chat-card" aria-label="Conversación de ejemplo">
+        <section class="chat-card" aria-label="Conversación de ejemplo" data-companion-message="Prueba una pregunta y mira la fuente debajo de la respuesta.">
           <div class="chat-heading">
             <span class="avatar" aria-hidden="true"><i></i><i></i></span>
             <div><h2>El rincón de Mía</h2><p><span class="status-dot" aria-hidden="true"></span> Lista para revisar un ejemplo</p></div>
@@ -168,7 +173,7 @@
         </section>
       </section>
 
-      <section class="test-record" aria-labelledby="test-title">
+      <section class="test-record" aria-labelledby="test-title" data-companion-message="Aquí están las observaciones y los cambios de la revisión.">
         <div class="test-heading"><span class="test-icon" aria-hidden="true">✳</span><div><p class="eyebrow">DETALLES DE TALLER</p><h2 id="test-title">Revisión del recorrido.</h2></div></div>
         <p><strong>Revisión · 16 dic 2026.</strong></p>
         <ul>
@@ -178,6 +183,19 @@
         </ul>
       </section>
     </main>
+    <aside class="scroll-companion" id="scroll-companion" aria-hidden="true" hidden>
+      <span class="companion-message" id="companion-message">Sigo por aquí.</span>
+      <span class="companion-figure">
+        <span class="companion-spark" aria-hidden="true">✦</span>
+        <span class="companion-ticket">
+          <i class="companion-eye"></i><i class="companion-eye"></i>
+          <span class="companion-smile"></span>
+          <span class="companion-lines"></span>
+        </span>
+        <span class="companion-arm arm-left"></span>
+        <span class="companion-arm arm-right"></span>
+      </span>
+    </aside>
     <footer><span class="footer-star" aria-hidden="true">✳</span> Mía Gastos · Un diseño de Andrea Arias · Datos ficticios <span class="footer-star" aria-hidden="true">✳</span></footer>
   </div>
 </body>
