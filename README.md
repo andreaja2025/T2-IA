@@ -51,3 +51,7 @@ Revisión de recorrido realizada el 16 de diciembre de 2026:
 
 El archivo `evidencia-semana-1-andrea.zip` contiene la maqueta y sus instrucciones.
 El repositorio está en <https://github.com/andreaja2025/T2-IA>.
+
+La lista de decisiones de uso responsable de la Semana 2 está en
+[`evidencia-semana-2-andrea.md`](evidencia-semana-2-andrea.md) y en el archivo
+`evidencia-semana-2-andrea.zip`.
